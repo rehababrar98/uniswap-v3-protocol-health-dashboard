@@ -26,6 +26,6 @@ across all chains, built using Dune Analytics and visualized in Tableau.
 ## Report
 Full written analysis available in `Uniswap_V3_Analysis_Report.docx`
 
-### Live Dashboard
+## Live Dashboard
 View the interactive dashboard here:
 [Uniswap v3 Protocol Health Dashboard](https://public.tableau.com/views/Uniswapv3ProtocolHealthDashboard/Dashboard1?:language=en-GB&:sid=&:display_count=n&:origin=viz_share_link)
